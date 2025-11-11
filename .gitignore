@@ -1,0 +1,16 @@
+# Ignorar el JDK
+oracleJdk-25/
+
+# Ignorar carpetas de VS Code
+.vscode/
+
+# Ignorar cache innecesaria
+.lh/
+
+# Ignorar archivos compilados
+*.class
+
+# Ignorar archivos temporales
+*.log
+*.tmp
+*.cache
